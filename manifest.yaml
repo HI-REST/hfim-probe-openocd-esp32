@@ -1,0 +1,16 @@
+# Espressif's OpenOCD as the GDB server in front of a board: the release
+# tarball of github.com/espressif/openocd-esp32, fetched by install.sh into
+# this package's directory with a pinned sha256. It drives the ESP32 chips
+# and sets Spike's hardware triggers, which Debian's 0.12.0 cannot use.
+# The board's config comes from board.yaml's hardware.probe.config.
+name: hfim-probe-openocd-esp32
+version: 0.12.0-esp32-20260831
+core: ">=1.14,<2"
+description: >-
+  Espressif's OpenOCD v0.12.0-esp32-20260831 (linux amd64 or arm64): the
+  ESP32-C3's built-in USB-JTAG, and the Spike rig's per-hart triggers.
+server:
+  command: bin/openocd
+  args: ["-s", "{root}/share/openocd/scripts", "-f", "{config}"]
+  ready: "Listening on port \\d+ for gdb connections"
+  startup_seconds: 20
