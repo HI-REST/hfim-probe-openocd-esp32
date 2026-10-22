@@ -5,7 +5,7 @@
 # The board's config comes from board.yaml's hardware.probe.config.
 name: hfim-probe-openocd-esp32
 version: 0.12.0-esp32-20260831
-core: ">=1.14,<2"
+core: ">=1.15,<2"
 description: >-
   Espressif's OpenOCD v0.12.0-esp32-20260831 (linux amd64 or arm64): the
   ESP32-C3's built-in USB-JTAG, and the Spike rig's per-hart triggers.
