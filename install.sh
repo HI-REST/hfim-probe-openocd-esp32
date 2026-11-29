@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 HI-REST and the HFIM contributors
+# SPDX-License-Identifier: MIT
 # Fetch Espressif's release for this machine into the package directory
 # hfim installs ($HFIM_PROBE_ROOT): bin/openocd and share/openocd/scripts.
 set -euo pipefail
